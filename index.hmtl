@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Adi & Marini</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>The Wedding of</h1>
+
+    <h2>Adi Putra Silalahi</h2>
+
+    <h2>&</h2>
+
+    <h2>Marini Panjaitan</h2>
+
+    <button>Buka Undangan</button>
+
+</body>
+</html>
